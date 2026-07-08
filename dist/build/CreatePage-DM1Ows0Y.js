@@ -1,1 +1,0 @@
-import{b2 as r,j as e,P as o}from"./strapi-DdbSJDBd.js";import{E as i}from"./EditPage-Bd2yGWEo.js";import"./selectors-Df_G4QpD.js";import"./useWebhooks-CHVvD8Sf.js";const c=()=>{const s=r(t=>t.admin_app.permissions.settings?.webhooks.create);return e.jsx(o.Protect,{permissions:s,children:e.jsx(i,{})})};export{c as ProtectedCreatePage};
