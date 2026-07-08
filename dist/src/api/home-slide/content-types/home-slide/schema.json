@@ -1,0 +1,57 @@
+{
+    "kind": "collectionType",
+    "collectionName": "home_slides",
+    "info": {
+        "singularName": "home-slide",
+        "pluralName": "home-slides",
+        "displayName": "home-slide"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "pluginOptions": {
+        "i18n": {
+            "localized": true
+        }
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "subtitle": {
+            "type": "string"
+        },
+        "buttonText": {
+            "type": "string"
+        },
+        "buttonLink": {
+            "type": "string"
+        },
+        "desktopImage": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ]
+        },
+        "mobileImage": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images",
+                "files",
+                "videos",
+                "audios"
+            ]
+        },
+        "Order": {
+            "type": "integer"
+        },
+        "active": {
+            "type": "boolean"
+        }
+    }
+}
