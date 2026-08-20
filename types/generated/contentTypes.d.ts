@@ -585,6 +585,44 @@ export interface ApiHomeSlideHomeSlide extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiInventoryInventory extends Struct.CollectionTypeSchema {
+  collectionName: 'inventories';
+  info: {
+    displayName: 'Inventory';
+    pluralName: 'inventories';
+    singularName: 'inventory';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::inventory.inventory'
+    > &
+      Schema.Attribute.Private;
+    Marca: Schema.Attribute.String;
+    Millaje: Schema.Attribute.String;
+    Modelo: Schema.Attribute.String;
+    photos: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios',
+      true
+    >;
+    Precio: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    Stock: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    VIN: Schema.Attribute.String;
+    Year: Schema.Attribute.String;
+  };
+}
+
 export interface ApiTutorialVideoTutorialVideo
   extends Struct.CollectionTypeSchema {
   collectionName: 'tutorial_videos';
@@ -1169,6 +1207,7 @@ declare module '@strapi/strapi' {
       'admin::user': AdminUser;
       'api::background-image.background-image': ApiBackgroundImageBackgroundImage;
       'api::home-slide.home-slide': ApiHomeSlideHomeSlide;
+      'api::inventory.inventory': ApiInventoryInventory;
       'api::tutorial-video.tutorial-video': ApiTutorialVideoTutorialVideo;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
