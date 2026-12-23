@@ -1,0 +1,5 @@
+# Dependencies
+node_modules/
+
+# Temporary files and local database
+.tmp/
