@@ -1,7 +1,0 @@
-"use strict";
-/**
- * home-slide service
- */
-Object.defineProperty(exports, "__esModule", { value: true });
-const strapi_1 = require("@strapi/strapi");
-exports.default = strapi_1.factories.createCoreService('api::home-slide.home-slide');
