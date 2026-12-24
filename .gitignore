@@ -70,3 +70,8 @@ Desktop.ini
 # ==========================================
 coverage/
 .nyc_output/
+
+# Strapi Media Library
+public/uploads/*
+!public/uploads/.gitkeep
+
