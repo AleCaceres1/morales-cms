@@ -17,7 +17,7 @@ node_modules/
 .cache/
 .strapi/
 .strapi-updater.json
-
+audit-*.json
 # ==========================================
 # Build and compilation
 # ==========================================
